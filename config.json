@@ -19,11 +19,12 @@
     "min_bb_width_pct": 0.0,
     "custom_extra_rules": [
       "Hindari entry short di area support dan entry long di area resistance (cek histori 24 jam). Tambahkan filter kehati-hatian saat harga mendekati EMA 9, 20, 50, 99, atau 200 untuk mengantisipasi pantulan harga.",
-      "Tambahkan logika deteksi struktur pasar: Jika tren utama turun, cari entry short saat harga membentuk Lower High (LH) dengan konfirmasi candle rejection di area resistance/penghalang. Jika tren utama naik, cari entry long saat harga membentuk Higher Low (HL) dengan konfirmasi candle rejection di area support."
+      "Tambahkan logika deteksi struktur pasar: Jika tren utama turun, cari entry short saat harga membentuk Lower High (LH) dengan konfirmasi candle rejection di area resistance/penghalang. Jika tren utama naik, cari entry long saat harga membentuk Higher Low (HL) dengan konfirmasi candle rejection di area support.",
+      "Tambahkan logika validasi struktur pasar: Untuk entry long, pastikan harga telah membentuk Higher Low (HL) dan untuk entry short pastikan telah membentuk Lower High (LH). Validasi kekuatan tren dengan memperhatikan volume dan panjang body candle sebelum eksekusi."
     ]
   },
   "strategy": "1. Deteksi Rezim Pasti (ADX 14 + Chop EMA 200): TRENDING atau SIDEWAYS. 2. Mode TRENDING: Fokus pada struktur HH/HL atau LH/LL. Bot harus mengidentifikasi area koreksi (LH untuk downtrend, HL untuk uptrend) yang didukung oleh pantulan EMA (99/50/20) dan konfirmasi candle rejection/SMI jenuh. 3. Mode SIDEWAYS: Acuan 15m (BB 15m + SMI 15m jenuh berbalik arah + S/R 24J), eksekusi di 5m. 4. Validasi Tutup Candle 5m & 15m: Candle tutup terakhir 5m dan 15m tidak boleh berlawanan dengan arah entry.",
-  "last_update_id": 698291222,
+  "last_update_id": 698291223,
   "pending_order": null,
   "active_trade": null,
   "stats": {
