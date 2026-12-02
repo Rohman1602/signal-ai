@@ -31,10 +31,10 @@
     "order_type": "LIMIT",
     "entry_price": 72.69,
     "tp_price": 72.09,
-    "sl_price": 72.92,
+    "sl_price": 72.69,
     "initial_sl_dist": 0.23,
     "bep_trigger_price": 72.46,
-    "bep_moved": false,
+    "bep_moved": true,
     "entry_open_time": 1796188800000,
     "entry_time": "02/12 12:20 WIB",
     "reason": "Market structure is SIDEWAYS with bearish momentum on short-term timeframes. Price is currently below 15m BB Mid and 5m EMAs, confirming short bias. Entry is positioned near the 15m BB Upper and 24h resistance level ($72.756), respecting the allow_short=True rule while avoiding support zones."
