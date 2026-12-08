@@ -25,17 +25,20 @@
   },
   "strategy": "1. Deteksi Rezim Pasti (ADX 14 + Chop EMA 200): TRENDING atau SIDEWAYS. 2. Mode TRENDING: Fokus pada struktur HH/HL atau LH/LL. Bot harus mengidentifikasi area koreksi (LH untuk downtrend, HL untuk uptrend) yang didukung oleh pantulan EMA (99/50/20) dan konfirmasi candle rejection/SMI jenuh. 3. Mode SIDEWAYS: Acuan 15m (BB 15m + SMI 15m jenuh berbalik arah + S/R 24J), eksekusi di 5m. 4. Validasi Tutup Candle 5m & 15m: Candle tutup terakhir 5m dan 15m tidak boleh berlawanan dengan arah entry.",
   "last_update_id": 698291228,
-  "pending_order": {
+  "pending_order": null,
+  "active_trade": {
     "direction": "LONG",
-    "limit_price": 59.99,
+    "order_type": "LIMIT",
+    "entry_price": 59.99,
     "tp_price": 60.59,
     "sl_price": 59.76,
     "initial_sl_dist": 0.23,
-    "created_open_time": 1796740200000,
-    "created_time": "08/12 21:31 WIB",
+    "bep_trigger_price": 60.22,
+    "bep_moved": false,
+    "entry_open_time": 1796740500000,
+    "entry_time": "08/12 21:35 WIB",
     "reason": "SIDEWAYS LONG siap: 15m BB Low ($59.66) + SMI15 (-40.64) + Sup 24J + C5m(BULLISH) & C15m(BULLISH) searah. | SIDEWAYS SHORT tunggu [BB15_Up=False, SMI15=-40.64/25.0, Res24J=True, C5m=BULLISH, C15m=BULLISH]."
   },
-  "active_trade": null,
   "stats": {
     "total_closed": 5,
     "tp_hit": 0,
